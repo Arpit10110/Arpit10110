@@ -63,7 +63,7 @@
   <!-- Title & Headline Stats -->
   <text x="80" y="22" class="title-text">arpit@github:~$ ./contributions.sh --activity</text>
   <text x="865" y="22" class="stats-summary" text-anchor="end">
-    <tspan class="stats-strong">1,928</tspan> in last 12 months · <tspan class="stats-strong">3,218</tspan> lifetime · <tspan class="stats-strong">42d</tspan> max streak
+    <tspan class="stats-strong">1,935</tspan> in last 12 months · <tspan class="stats-strong">3,225</tspan> lifetime · <tspan class="stats-strong">42d</tspan> max streak
   </text>
 
   <!-- Labels -->
@@ -451,7 +451,7 @@
     <rect x="779.0" y="117.0" width="10.5" height="10.5" rx="2.5" fill="#006D32" opacity="0.95"><animate attributeName="opacity" from="0.3" to="0.95" dur="0.4s" begin="1.07s" fill="freeze" /></rect>
     <rect x="779.0" y="131.0" width="10.5" height="10.5" rx="2.5" fill="#006D32" opacity="0.95"><animate attributeName="opacity" from="0.3" to="0.95" dur="0.4s" begin="1.07s" fill="freeze" /></rect>
     <rect x="779.0" y="145.0" width="10.5" height="10.5" rx="2.5" fill="#006D32" opacity="0.95"><animate attributeName="opacity" from="0.3" to="0.95" dur="0.4s" begin="1.07s" fill="freeze" /></rect>
-    <rect x="779.0" y="159.0" width="10.5" height="10.5" rx="2.5" fill="#0E4429" opacity="0.95"><animate attributeName="opacity" from="0.3" to="0.95" dur="0.4s" begin="1.07s" fill="freeze" /></rect>
+    <rect x="779.0" y="159.0" width="10.5" height="10.5" rx="2.5" fill="#006D32" opacity="0.95"><animate attributeName="opacity" from="0.3" to="0.95" dur="0.4s" begin="1.07s" fill="freeze" /></rect>
   </g>
 
   <!-- Legend -->
