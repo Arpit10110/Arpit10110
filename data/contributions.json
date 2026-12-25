@@ -1,19 +1,14 @@
 {
-  "generated_at": "2026-12-24T13:44:34.186549+00:00",
+  "generated_at": "2026-12-25T13:37:54.862077+00:00",
   "username": "Arpit10110",
-  "total_lifetime": 3301,
-  "total_past_year": 1959,
+  "total_lifetime": 3309,
+  "total_past_year": 1961,
   "active_days_past_year": 250,
-  "current_streak": 50,
-  "longest_streak": 50,
-  "start_date": "2025-12-26",
-  "end_date": "2026-12-24",
+  "current_streak": 51,
+  "longest_streak": 51,
+  "start_date": "2025-12-27",
+  "end_date": "2026-12-25",
   "days": [
-    {
-      "date": "2025-12-26",
-      "count": 6,
-      "level": 2
-    },
     {
       "date": "2025-12-27",
       "count": 0,
@@ -1826,6 +1821,11 @@
     },
     {
       "date": "2026-12-24",
+      "count": 8,
+      "level": 2
+    },
+    {
+      "date": "2026-12-25",
       "count": 5,
       "level": 1
     }
